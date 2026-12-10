@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T16:16:05.599Z",
+  "updatedAt": "2026-12-10T18:12:22.141Z",
   "problems": [
     {
       "frontendId": "171",
@@ -24,6 +24,26 @@
           "path": "my solutions/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
           "sha": "f05d32ae4e30914ed65cee9cb2905fa301b346df",
           "lastSyncedAt": "2026-12-10T16:16:05.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "738",
+      "title": "Monotone Increasing Digits",
+      "slug": "monotone-increasing-digits",
+      "problemName": "0738-monotone-increasing-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "folderPath": "my solutions/0738-monotone-increasing-digits/",
+      "readmePath": "my solutions/0738-monotone-increasing-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0738-monotone-increasing-digits.py",
+          "path": "my solutions/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
+          "sha": "6c523996072fb5077974e6e8bbba37a18f6506f4",
+          "lastSyncedAt": "2026-12-10T18:12:22.141Z"
         }
       ]
     }
