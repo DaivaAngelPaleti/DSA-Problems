@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
+| 2 | 1 | 1 | 0 |
 
 ## Activity
 
@@ -15,19 +15,21 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 1 | 100% |
-| String | 1 | 100% |
+| Math | 2 | 100% |
+| Greedy | 1 | 50% |
+| String | 1 | 50% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Math](Topics/math/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [String](Topics/string/) | 1 |
 <!---LeetHub Summary End-->
