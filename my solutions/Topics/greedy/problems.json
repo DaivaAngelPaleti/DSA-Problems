@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greedy",
+    "name": "Greedy",
+    "tagId": "17"
+  },
+  "updatedAt": "2026-12-10T18:12:22.141Z",
+  "problems": [
+    {
+      "frontendId": "738",
+      "title": "Monotone Increasing Digits",
+      "slug": "monotone-increasing-digits",
+      "problemName": "0738-monotone-increasing-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "folderPath": "my solutions/0738-monotone-increasing-digits/",
+      "readmePath": "my solutions/0738-monotone-increasing-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0738-monotone-increasing-digits.py",
+          "path": "my solutions/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
+          "sha": "6c523996072fb5077974e6e8bbba37a18f6506f4",
+          "lastSyncedAt": "2026-12-10T18:12:22.141Z"
+        }
+      ]
+    }
+  ]
+}
