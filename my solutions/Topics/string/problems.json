@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-10T16:16:05.599Z",
+  "problems": [
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "my solutions/0171-excel-sheet-column-number/",
+      "readmePath": "my solutions/0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "my solutions/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "f05d32ae4e30914ed65cee9cb2905fa301b346df",
+          "lastSyncedAt": "2026-12-10T16:16:05.599Z"
+        }
+      ]
+    }
+  ]
+}
