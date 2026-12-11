@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-11T09:32:58.129Z",
+  "problems": [
+    {
+      "frontendId": "453",
+      "title": "Minimum Moves to Equal Array Elements",
+      "slug": "minimum-moves-to-equal-array-elements",
+      "problemName": "0453-minimum-moves-to-equal-array-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements/",
+      "folderPath": "my solutions/0453-minimum-moves-to-equal-array-elements/",
+      "readmePath": "my solutions/0453-minimum-moves-to-equal-array-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0453-minimum-moves-to-equal-array-elements.py",
+          "path": "my solutions/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
+          "sha": "453201249c9082bfc3daad51a0e48267dc657591",
+          "lastSyncedAt": "2026-12-11T09:32:58.129Z"
+        }
+      ]
+    }
+  ]
+}
